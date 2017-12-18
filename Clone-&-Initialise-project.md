@@ -43,6 +43,7 @@ git flow <feature / release / hotfix> <start / finish / publish / pull> <NAME>
   - `git flow feature start MYFEATURE`
   - commits vos changements (`git add .......`, `git commit -m "....."` ...)
   - `git flow feature finish MYFEATURE`
+  - `git push "origin" develop`
 
 Si vous êtes plusieurs à travailler sur une feature :
   * pour publier/pousser : `git flow feature publish MYFEATURE`
@@ -56,4 +57,5 @@ Si vous êtes plusieurs à travailler sur une feature :
   - `git push origin master`
   - `git push --tags`
 
-Pour récupérer une livraison en cours : `git flow release track RELEASE`.
+Pour récupérer une livraison en cours : `git flow release track RELEASE`.  
+Pour pousser toutes les branches : `git push --all --progress "origin"`.
